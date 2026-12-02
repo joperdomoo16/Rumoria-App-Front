@@ -1,0 +1,113 @@
+:root { color-scheme: light; box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body { margin: 0; padding: 0; font: 14px -apple-system, BlinkMacSystemFont, sans-serif; background: #fff; color: #000; }
+img { max-width: 100%; }
+[hidden]:not([hidden=until-found i]) { display: none !important; } /* evita que otros display pisen el atributo hidden */
+
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("../../fuentes/manrope-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 500; font-display: swap; src: url("../../fuentes/manrope-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 600; font-display: swap; src: url("../../fuentes/manrope-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 700; font-display: swap; src: url("../../fuentes/manrope-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("../../fuentes/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 600; font-display: swap; src: url("../../fuentes/source-sans-3-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../../fuentes/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../../fuentes/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root, [data-theme="claro"] {
+  --perla: #f4f4f5;
+  --superficie: #ffffff;
+  --tinta: #18181b;
+  --tinta-suave: #52525b;
+  --petroleo: #00786f;
+  --seleccion-suave: #e4f5ef;
+  --albaricoque: #ffc578;
+  --divisor: #d4d4d8;
+  --rojo: #b33a2b;
+  --sobre-petroleo: #ffffff;
+  --sobre-albaricoque: var(--tinta);
+  --borde-control: #71717a;
+  --sobre-rojo: #ffffff;
+  --rojo-suave: #fbe9e6;
+  --perla-oscura: #e4e4e7;
+  --velo: #18181b7a;
+  --sello: #18181b;
+  --sello-borde: #18181b00;
+  --sobre-sello: #ffffff;
+  --sobre-sello-suave: #d4d4d8;
+  --sobre-imagen: #ffffff;
+  --icono-app: #00786f;
+  --sobre-icono-app: #ffffff;
+  --resalte: #ffc578;
+  --sobre-resalte: #18181b;
+  --anillo-foco: 0 0 0 2px #ffffff, 0 0 0 4px #00786f;
+  --sombra-flotante: 0 -8px 24px -16px #18181b59;
+}
+[data-theme="oscuro"] {
+  --perla: #111113;
+  --superficie: #27272b;
+  --tinta: #f4f4f5;
+  --tinta-suave: #a1a1aa;
+  --petroleo: #3dbdad;
+  --seleccion-suave: #123530;
+  --albaricoque: #ffc578;
+  --divisor: #38383e;
+  --rojo: #f27a68;
+  --sobre-petroleo: #111113;
+  --sobre-albaricoque: #18181b;
+  --borde-control: #7d7d87;
+  --sobre-rojo: #18181b;
+  --rojo-suave: #3d1e1a;
+  --perla-oscura: #1d1d21;
+  --velo: #000000a6;
+  --sello: #2a2419;
+  --sello-borde: #ffc57899;
+  --sobre-sello: #f4f4f5;
+  --sobre-sello-suave: #d6d0c5;
+  --sobre-imagen: #ffffff;
+  --icono-app: #00786f;
+  --sobre-icono-app: #ffffff;
+  --resalte: #ffc57800;
+  --sobre-resalte: #ffc578;
+  --anillo-foco: 0 0 0 2px #111113, 0 0 0 4px #3dbdad;
+  --sombra-flotante: 0 -8px 24px -16px #000000b3;
+}
+:root {
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 12px;
+  --espacio-4: 16px;
+  --espacio-5: 20px;
+  --espacio-6: 24px;
+  --espacio-8: 32px;
+  --espacio-10: 40px;
+  --radio-s: 8px;
+  --radio-m: 12px;
+  --radio-l: 16px;
+  --radio-total: 9999px;
+  --objetivo-tactil: 44px;
+  --alto-control: 52px;
+  --icono: 24px;
+  --ancho-pantalla: 424px;
+  --font-titulos: Manrope, system-ui, sans-serif;
+  --font-texto: "Source Sans 3", system-ui, sans-serif;
+  --font-tiempos: "IBM Plex Mono", ui-monospace, monospace;
+}
+.marca { font-family: var(--font-titulos); font-size: 24px; line-height: 28px; font-weight: 600; }
+.marca-grande { font-family: var(--font-titulos); font-size: 32px; line-height: 38px; font-weight: 600; letter-spacing: -0.01em; }
+.titulo-pantalla { font-family: var(--font-titulos); font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.01em; }
+.titulo-seccion { font-family: var(--font-titulos); font-size: 24px; line-height: 30px; font-weight: 500; letter-spacing: -0.01em; }
+.eslogan { font-family: var(--font-titulos); font-size: 20px; line-height: 26px; font-weight: 500; }
+.titulo-serie { font-family: var(--font-titulos); font-size: 17px; line-height: 22px; font-weight: 600; }
+.iniciales { font-family: var(--font-titulos); font-size: 16px; line-height: 20px; font-weight: 600; }
+.iniciales-s { font-family: var(--font-titulos); font-size: 12px; line-height: 16px; font-weight: 600; }
+.cuerpo { font-family: var(--font-texto); font-size: 16px; line-height: 24px; font-weight: 400; }
+.cuerpo-fuerte { font-family: var(--font-texto); font-size: 16px; line-height: 22px; font-weight: 600; }
+.boton { font-family: var(--font-texto); font-size: 16px; line-height: 20px; font-weight: 600; }
+.etiqueta { font-family: var(--font-texto); font-size: 14px; line-height: 20px; font-weight: 400; }
+.enlace { font-family: var(--font-texto); font-size: 14px; line-height: 20px; font-weight: 600; }
+.metadato { font-family: var(--font-texto); font-size: 14px; line-height: 20px; font-weight: 400; }
+.metadato-fuerte { font-family: var(--font-texto); font-size: 14px; line-height: 20px; font-weight: 600; }
+.antetitulo { font-family: var(--font-texto); font-size: 13px; line-height: 18px; font-weight: 600; letter-spacing: 0.04em; }
+.pie { font-family: var(--font-texto); font-size: 13px; line-height: 18px; font-weight: 400; }
+.pie-fuerte { font-family: var(--font-texto); font-size: 13px; line-height: 18px; font-weight: 600; }
+.tiempo { font-family: var(--font-tiempos); font-size: 13px; line-height: 18px; font-weight: 500; }

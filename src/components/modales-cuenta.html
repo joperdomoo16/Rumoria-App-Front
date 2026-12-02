@@ -1,0 +1,112 @@
+<template id="pr-c-ajustes-desvincular"><div class="pr-capa rm-raiz"><div class="rm-velo"></div><section aria-labelledby="desv-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="desv-t">¿Desvincular Google?</h2>
+<p class="rm-hoja__texto cuerpo">Ya no podrás iniciar sesión con Google. Podrás seguir entrando con tu correo y contraseña.</p>
+<div class="rm-hoja__acciones"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button><button class="rm-boton rm-boton--peligro boton" data-accion="desvincular" type="button">Desvincular</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-avatar-subir"><div class="pr-capa rm-raiz rm-acento-cuenta"><div class="rm-velo"></div><section aria-labelledby="foto-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="foto-t">Foto de perfil</h2>
+<p class="rm-hoja__texto metadato">JPG o PNG, de al menos 400 × 400 px. Después podrás encuadrarla.</p>
+<div class="rm-menu rm-menu--detalle" style="margin-top: var(--espacio-3)">
+<button class="rm-menu__opcion" data-accion="cerrar-ir" data-n="avatar-recorte" type="button"><span aria-hidden="true" class="rm-menu__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg></span><span class="rm-menu__texto"><span class="cuerpo-fuerte">Tomar foto</span><span class="pie">Usa la cámara del teléfono</span></span><span class="rm-menu__fin"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></button>
+<button class="rm-menu__opcion" data-accion="cerrar-ir" data-n="avatar-recorte" type="button"><span aria-hidden="true" class="rm-menu__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M18 22H4a2 2 0 0 1-2-2V6"></path><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"></path><circle cx="12" cy="8" r="2"></circle><rect height="16" rx="2" width="16" x="6" y="2"></rect></svg></span><span class="rm-menu__texto"><span class="cuerpo-fuerte">Elegir de la galería</span><span class="pie">Fotos guardadas en el teléfono</span></span><span class="rm-menu__fin"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span></button>
+</div>
+<div class="rm-hoja__acciones" style="margin-top: var(--espacio-4)"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-edad-menor"><div class="pr-capa rm-raiz rm-oyente"><div class="rm-velo"></div><section aria-labelledby="menor-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<div class="rm-hoja__centro">
+<span aria-hidden="true" class="rm-sello"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><rect height="11" rx="2" ry="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="menor-t" style="margin-top: var(--espacio-4)">Este capítulo no está disponible</h2>
+<p class="rm-hoja__texto cuerpo">En Colombia, la mayoría de edad legal es de 18 años. Podrás escuchar el contenido explícito cuando la cumplas.</p>
+</div>
+<div class="rm-hoja__acciones"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Entendido</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-edad-pais"><div class="pr-capa rm-raiz rm-oyente"><div class="rm-velo"></div><section aria-labelledby="pais-t" aria-modal="true" class="rm-hoja rm-hoja--alta" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="pais-t">País de residencia</h2>
+<p class="rm-hoja__texto metadato">La mayoría de edad legal depende del país donde vives.</p>
+<div class="rm-hoja__desplazable"><div aria-labelledby="pais-t" class="rm-opciones" role="radiogroup" style="margin-top: var(--espacio-4)"><button aria-checked="true" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Colombia</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">México</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Argentina</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Chile</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Perú</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Ecuador</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">España</span><span class="pie">Mayoría de edad: 18 años</span></span></button><button aria-checked="false" class="rm-opcion-radio" role="radio" type="button"><span aria-hidden="true" class="rm-opcion-radio__marca"></span><span class="rm-opcion-radio__texto"><span class="cuerpo-fuerte">Estados Unidos</span><span class="pie">Mayoría de edad: 18 años</span></span></button></div></div>
+<div class="rm-hoja__base"><button class="rm-boton rm-boton--principal rm-boton--bloque boton" data-accion="pais-listo" type="button">Listo</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-edad-verificar"><div class="pr-capa rm-raiz rm-oyente"><div class="rm-velo"></div><section aria-labelledby="edad-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<div class="rm-hoja__cabecera" style="border: 0; padding-bottom: 0">
+<span aria-label="Explícito" class="rm-explicito rm-explicito--grande titulo-serie" role="img">E</span>
+<span class="rm-hoja__cabecera-texto"><span class="titulo-seccion" id="edad-t">Contenido explícito</span><span class="pie">La primera llamada · La Noche Roja</span></span></div>
+<p class="rm-hoja__texto cuerpo" style="margin-top: var(--espacio-4)">Este capítulo incluye lenguaje explícito, violencia o temas para adultos. Confirma tu fecha de nacimiento para verificar que tienes la mayoría de edad legal de tu país.</p>
+<p class="etiqueta" id="edad-fecha" style="margin-top: var(--espacio-4); color: var(--tinta-suave)">Fecha de nacimiento</p>
+<div aria-labelledby="edad-fecha" class="rm-selectores" role="group" style="margin-top: var(--espacio-2)"><button aria-haspopup="listbox" class="rm-selector" data-accion="fecha" type="button"><span class="rm-selector__nombre pie">Día</span><span class="rm-selector__fila"><span class="cuerpo-fuerte">Elegir</span><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></span></button><button aria-haspopup="listbox" class="rm-selector" data-accion="fecha" type="button"><span class="rm-selector__nombre pie">Mes</span><span class="rm-selector__fila"><span class="cuerpo-fuerte">Elegir</span><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></span></button><button aria-haspopup="listbox" class="rm-selector" data-accion="fecha" type="button"><span class="rm-selector__nombre pie">Año</span><span class="rm-selector__fila"><span class="cuerpo-fuerte">Elegir</span><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></span></button></div>
+<p class="etiqueta" style="margin-top: var(--espacio-4); color: var(--tinta-suave)">País de residencia</p>
+<button aria-haspopup="listbox" class="rm-selector rm-selector--simple" data-capa-cambiar="edad-pais" style="margin-top: var(--espacio-2)" type="button"><span class="rm-selector__fila"><span class="cuerpo-fuerte">Colombia</span><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+<p class="pie" style="margin-top: var(--espacio-2); color: var(--tinta-suave)">Mayoría de edad legal en Colombia: 18 años</p>
+<div class="rm-hoja__acciones" style="margin-top: var(--espacio-5)"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button><button class="rm-boton rm-boton--principal boton" data-accion="verificar-edad" style="flex: 1.6" type="button">Verificar y reproducir</button></div>
+<p class="rm-hoja__pie pie"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><rect height="11" rx="2" ry="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Tu fecha de nacimiento no se muestra en tu perfil.</p>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-recuperar"><div class="pr-capa rm-raiz rm-acento-cuenta"><div class="rm-velo"></div><section aria-labelledby="recuperar-titulo" aria-modal="true" class="rm-hoja" role="dialog">
+<span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="recuperar-titulo">Restablecer contraseña</h2>
+<p class="rm-hoja__texto cuerpo">Escribe el correo de tu cuenta y te enviaremos un enlace para crear una contraseña nueva.</p>
+<form action="#" class="rm-formulario" novalidate="" onsubmit="return false" style="margin-top: var(--espacio-5)">
+<div class="rm-campo">
+<label class="rm-campo__etiqueta etiqueta" for="recuperar-correo">Correo Electrónico</label>
+<div class="rm-campo__control"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><input autocomplete="email" class="rm-campo__entrada cuerpo" id="recuperar-correo" inputmode="email" placeholder="nombre@ejemplo.com" type="email"/></div>
+</div>
+<div class="rm-hoja__acciones" style="margin-top: var(--espacio-2)">
+<button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button>
+<button class="rm-boton rm-boton--principal boton" data-capa-cambiar="recuperar-enviado" type="submit">Enviar enlace</button>
+</div>
+</form>
+<div aria-hidden="true" class="rm-indicador-inicio"></div>
+</section></div></template>
+
+<template id="pr-c-recuperar-enviado"><div class="pr-capa rm-raiz rm-acento-cuenta"><div class="rm-velo"></div><section aria-labelledby="enviado-titulo" aria-modal="true" class="rm-hoja" role="dialog">
+<span aria-hidden="true" class="rm-hoja__asa"></span>
+<div class="rm-hoja__centro">
+<span aria-hidden="true" class="rm-sello rm-sello--acento"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"></path><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path><path d="m16 19 2 2 4-4"></path></svg></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="enviado-titulo" style="margin-top: var(--espacio-4)">¡Correo enviado!</h2>
+<p class="rm-hoja__texto cuerpo">Si existe una cuenta con <strong class="cuerpo-fuerte" style="color: var(--tinta)">alex@rumoria.app</strong>, recibirás un enlace para crear una contraseña nueva. Revisa también tu carpeta de spam.</p>
+</div>
+<div class="rm-hoja__acciones">
+<button class="rm-boton rm-boton--principal boton" data-cerrar="" type="button">Entendido</button>
+</div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div>
+</section></div></template>
+
+<template id="pr-c-seguridad-eliminar"><div class="pr-capa rm-raiz"><div class="rm-velo"></div><section aria-labelledby="elim-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<div class="rm-hoja__centro">
+<span aria-hidden="true" class="rm-sello" style="background: var(--rojo-suave); color: var(--rojo)"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="elim-t" style="margin-top: var(--espacio-4)">¿Eliminar cuenta?</h2>
+<p class="rm-hoja__texto cuerpo">Se eliminarán todos tus datos, series, episodios y configuraciones. Esta acción no se puede deshacer.</p>
+</div>
+<div class="rm-hoja__acciones rm-hoja__acciones--columna"><button class="rm-boton rm-boton--peligro rm-boton--bloque boton" data-accion="eliminar-cuenta" type="button">Sí, eliminar mi cuenta</button><button class="rm-boton rm-boton--secundario rm-boton--bloque boton" data-cerrar="" type="button">Cancelar</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-soporte"><div class="pr-capa rm-raiz"><div class="rm-velo"></div><section aria-labelledby="sop-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="sop-t">Escribir a soporte</h2>
+<p class="rm-hoja__texto metadato">Respondemos por correo en menos de 24 horas hábiles.</p>
+<p class="etiqueta" id="sop-tema" style="margin-top: var(--espacio-4); color: var(--tinta-suave)">Tema</p>
+<ul aria-labelledby="sop-tema" class="rm-chips" role="radiogroup" style="margin-top: var(--espacio-2)"><li><button aria-checked="true" aria-pressed="true" class="rm-chip pie-fuerte" role="radio" type="button">Cuenta y acceso</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Pagos y planes</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Contenido</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Otro</button></li></ul>
+<p class="rm-hoja__pie pie" style="justify-content: flex-start; margin-top: var(--espacio-3)"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Te responderemos a alex@rumoria.app</p>
+<div class="rm-campo" style="margin-top: var(--espacio-4)">
+<div class="rm-campo__cabecera"><label class="rm-campo__etiqueta etiqueta" for="sop-msj">Mensaje</label><span class="rm-campo__contador pie">0/1000</span></div>
+<textarea class="rm-campo__area cuerpo" id="sop-msj" maxlength="1000" placeholder="Cuéntanos qué pasó y, si puedes, desde qué teléfono." rows="4"></textarea>
+</div>
+<div class="rm-hoja__acciones"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button><button class="rm-boton rm-boton--principal boton" data-accion="enviar-soporte" style="flex: 1.6" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>Enviar mensaje</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+
+<template id="pr-c-soporte-acceso"><div class="pr-capa rm-raiz rm-acento-cuenta"><div class="rm-velo"></div><section aria-labelledby="sop-t" aria-modal="true" class="rm-hoja" role="dialog"><span aria-hidden="true" class="rm-hoja__asa"></span>
+<h2 class="rm-hoja__titulo titulo-seccion" id="sop-t">Escribir a soporte</h2>
+<p class="rm-hoja__texto metadato">Respondemos por correo en menos de 24 horas hábiles.</p>
+<p class="etiqueta" id="sop-tema" style="margin-top: var(--espacio-4); color: var(--tinta-suave)">Tema</p>
+<ul aria-labelledby="sop-tema" class="rm-chips" role="radiogroup" style="margin-top: var(--espacio-2)"><li><button aria-checked="true" aria-pressed="true" class="rm-chip pie-fuerte" role="radio" type="button">Cuenta y acceso</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Pagos y planes</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Contenido</button></li><li><button aria-checked="false" aria-pressed="false" class="rm-chip pie-fuerte" role="radio" type="button">Otro</button></li></ul>
+<div class="rm-campo" style="margin-top: var(--espacio-4)"><label class="rm-campo__etiqueta etiqueta" for="sop-correo">Correo de contacto</label>
+<div class="rm-campo__control"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><input autocomplete="email" class="rm-campo__entrada cuerpo" id="sop-correo" placeholder="nombre@ejemplo.com" type="email"/></div></div>
+<div class="rm-campo" style="margin-top: var(--espacio-4)">
+<div class="rm-campo__cabecera"><label class="rm-campo__etiqueta etiqueta" for="sop-msj">Mensaje</label><span class="rm-campo__contador pie">0/1000</span></div>
+<textarea class="rm-campo__area cuerpo" id="sop-msj" maxlength="1000" placeholder="Cuéntanos qué pasó y, si puedes, desde qué teléfono." rows="4"></textarea>
+</div>
+<div class="rm-hoja__acciones"><button class="rm-boton rm-boton--secundario boton" data-cerrar="" type="button">Cancelar</button><button class="rm-boton rm-boton--principal boton" data-accion="enviar-soporte" style="flex: 1.6" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>Enviar mensaje</button></div>
+<div aria-hidden="true" class="rm-indicador-inicio"></div></section></div></template>
+</body>

@@ -1,0 +1,1795 @@
+{
+  "series": {
+    "eco": {
+      "titulo": "El Eco del Vacío",
+      "portada": "img/portada-eco-del-vacio.webp",
+      "creador": "Lucía Vega",
+      "ini": "LV",
+      "foto": "img/retrato-10.webp",
+      "perfil": "perfil-lucia",
+      "ficha": "detalle-serie",
+      "resenas": 312,
+      "valor": "4,9",
+      "binaural": true,
+      "guardada": true,
+      "caps": [
+        "eco-1",
+        "eco-2",
+        "eco-3",
+        "eco-4",
+        "eco-t2-1",
+        "eco-t2-2"
+      ],
+      "cat": "Ciencia Ficción",
+      "meta": "2 temporadas"
+    },
+    "noche": {
+      "titulo": "La Noche Roja",
+      "portada": "img/portada-noche-roja.webp",
+      "creador": "Valeria Ríos",
+      "ini": "",
+      "foto": "img/retrato-04.webp",
+      "perfil": "perfil-publico",
+      "ficha": "detalle-noche",
+      "resenas": 201,
+      "valor": "4,8",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "noche-1",
+        "noche-2",
+        "noche-3",
+        "noche-4",
+        "noche-5"
+      ],
+      "cat": "Terror",
+      "meta": "5 capítulos"
+    },
+    "expediente": {
+      "titulo": "Expediente 23",
+      "portada": "img/portada-expediente-23.webp",
+      "creador": "Ana Ríos",
+      "ini": "AR",
+      "foto": "img/retrato-02.webp",
+      "perfil": "perfil-ana",
+      "ficha": "detalle-expediente",
+      "resenas": 176,
+      "valor": "4,9",
+      "binaural": false,
+      "guardada": true,
+      "caps": [
+        "expediente-1",
+        "expediente-2",
+        "expediente-3",
+        "expediente-4",
+        "expediente-5"
+      ],
+      "cat": "Crimen",
+      "meta": "5 capítulos"
+    },
+    "modo": {
+      "titulo": "Modo Jugador",
+      "portada": "img/portada-modo-jugador.webp",
+      "creador": "Diego Torres",
+      "ini": "DT",
+      "foto": "img/retrato-01.webp",
+      "perfil": "perfil-diego",
+      "ficha": "detalle-modo",
+      "resenas": 143,
+      "valor": "4,7",
+      "binaural": false,
+      "guardada": true,
+      "caps": [
+        "modo-1",
+        "modo-2",
+        "modo-3",
+        "modo-t2-1",
+        "modo-t2-2",
+        "modo-t2-3"
+      ],
+      "cat": "Cultura Geek",
+      "meta": "2 temporadas"
+    },
+    "cuenta": {
+      "titulo": "Cuenta Regresiva",
+      "portada": "img/portada-cuenta-regresiva.webp",
+      "creador": "Martín Ferrer",
+      "ini": "MF",
+      "foto": "img/retrato-23.webp",
+      "perfil": "perfil-martin",
+      "ficha": "detalle-cuenta",
+      "resenas": 98,
+      "valor": "4,7",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "cuenta-1",
+        "cuenta-2",
+        "cuenta-3",
+        "cuenta-4",
+        "cuenta-5",
+        "cuenta-6"
+      ],
+      "cat": "Suspenso",
+      "meta": "6 capítulos"
+    },
+    "aldara": {
+      "titulo": "Crónicas de Aldara",
+      "portada": "img/portada-cronicas-de-aldara.webp",
+      "creador": "Rumoria Original",
+      "ini": "",
+      "foto": "img/retrato-rumoria.webp",
+      "perfil": "perfil-rumoria",
+      "ficha": "detalle-aldara",
+      "resenas": 254,
+      "valor": "4,8",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "aldara-1",
+        "aldara-2",
+        "aldara-3",
+        "aldara-t2-1",
+        "aldara-t2-2"
+      ],
+      "cat": "Fantasía",
+      "meta": "2 temporadas"
+    },
+    "frecuencia": {
+      "titulo": "Frecuencia del Corazón",
+      "portada": "img/portada-frecuencia-del-corazon.webp",
+      "creador": "Camila Torres",
+      "ini": "",
+      "foto": "img/retrato-11.webp",
+      "perfil": "perfil-camila",
+      "ficha": "detalle-frecuencia",
+      "resenas": 73,
+      "valor": "4,5",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "frecuencia-1",
+        "frecuencia-2",
+        "frecuencia-3",
+        "frecuencia-4",
+        "frecuencia-5"
+      ],
+      "cat": "Romance",
+      "meta": "5 capítulos"
+    },
+    "micro": {
+      "titulo": "Micrófono Abierto",
+      "portada": "img/portada-microfono-abierto.webp",
+      "creador": "Los Tres Tercios",
+      "ini": "3T",
+      "foto": "img/retrato-08.webp",
+      "perfil": "perfil-tres",
+      "ficha": "detalle-micro",
+      "resenas": 88,
+      "valor": "4,6",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "micro-1",
+        "micro-2",
+        "micro-3",
+        "micro-4",
+        "micro-5"
+      ],
+      "cat": "Comedia",
+      "meta": "5 capítulos"
+    },
+    "respira": {
+      "titulo": "Respira Hondo",
+      "portada": "img/portada-respira-hondo.webp",
+      "creador": "Natalia Restrepo",
+      "ini": "",
+      "foto": "img/retrato-17.webp",
+      "perfil": "perfil-natalia",
+      "ficha": "detalle-respira",
+      "resenas": 120,
+      "valor": "4,8",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "respira-1",
+        "respira-2",
+        "respira-3",
+        "respira-4",
+        "respira-5"
+      ],
+      "cat": "Salud, Fitness y Bienestar",
+      "meta": "5 capítulos"
+    },
+    "socrates": {
+      "titulo": "Diálogos con Sócrates",
+      "portada": "img/portada-dialogos-con-socrates.webp",
+      "creador": "Andrés Mejía",
+      "ini": "",
+      "foto": "img/retrato-05.webp",
+      "perfil": "perfil-andres",
+      "ficha": "detalle-socrates",
+      "resenas": 64,
+      "valor": "4,6",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "socrates-1",
+        "socrates-2",
+        "socrates-3",
+        "socrates-4",
+        "socrates-5"
+      ],
+      "cat": "Historia y Filosofía",
+      "meta": "5 capítulos"
+    },
+    "jaque": {
+      "titulo": "Jaque al Rey",
+      "portada": "img/portada-jaque-al-rey.webp",
+      "creador": "Daniel Cárdenas",
+      "ini": "",
+      "foto": "img/retrato-26.webp",
+      "perfil": "perfil-daniel",
+      "ficha": "detalle-jaque",
+      "resenas": 51,
+      "valor": "4,5",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "jaque-1",
+        "jaque-2",
+        "jaque-3",
+        "jaque-4",
+        "jaque-5"
+      ],
+      "cat": "Negocios y Finanzas",
+      "meta": "5 capítulos"
+    },
+    "mente": {
+      "titulo": "Mente Curiosa",
+      "portada": "img/portada-mente-curiosa.webp",
+      "creador": "Sofía Lozano",
+      "ini": "",
+      "foto": "img/retrato-24.webp",
+      "perfil": "perfil-sofia",
+      "ficha": "detalle-mente",
+      "resenas": 59,
+      "valor": "4,7",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "mente-1",
+        "mente-2",
+        "mente-3",
+        "mente-4",
+        "mente-5"
+      ],
+      "cat": "Educación",
+      "meta": "5 capítulos"
+    },
+    "telon": {
+      "titulo": "Detrás del Telón",
+      "portada": "img/portada-detras-del-telon.webp",
+      "creador": "Elena Duarte",
+      "ini": "",
+      "foto": "img/retrato-22.webp",
+      "perfil": "perfil-elena",
+      "ficha": "detalle-telon",
+      "resenas": 47,
+      "valor": "4,6",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "telon-1",
+        "telon-2",
+        "telon-3",
+        "telon-4",
+        "telon-5"
+      ],
+      "cat": "Arte y Entretenimiento",
+      "meta": "5 capítulos"
+    },
+    "senales": {
+      "titulo": "Señales de Ciudad",
+      "portada": "img/portada-senales-de-ciudad.webp",
+      "creador": "Alex Rivera",
+      "ini": "",
+      "foto": "img/retrato-21.webp",
+      "perfil": "perfil-propio",
+      "ficha": "detalle-senales",
+      "resenas": 460,
+      "valor": "4,5",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "senales-1",
+        "senales-2",
+        "senales-3",
+        "senales-4",
+        "senales-5",
+        "senales-6",
+        "senales-7",
+        "senales-8",
+        "senales-9",
+        "senales-10",
+        "senales-11",
+        "senales-12",
+        "senales-13",
+        "senales-14",
+        "senales-15",
+        "senales-16",
+        "senales-17",
+        "senales-18",
+        "senales-19",
+        "senales-20",
+        "senales-21",
+        "senales-22",
+        "senales-23",
+        "senales-24",
+        "senales-t2-1",
+        "senales-t2-2",
+        "senales-t2-3",
+        "senales-t2-4",
+        "senales-t2-5"
+      ],
+      "cat": "Noticias y Actualidad",
+      "meta": "2 temporadas"
+    },
+    "cuentos": {
+      "titulo": "Cuentos para Apagar la Luz",
+      "portada": "img/portada-cuentos-apagar-la-luz.webp",
+      "creador": "Alex Rivera",
+      "ini": "",
+      "foto": "img/retrato-21.webp",
+      "perfil": "perfil-propio",
+      "ficha": "detalle-cuentos",
+      "resenas": 54,
+      "valor": "4,9",
+      "binaural": false,
+      "guardada": false,
+      "caps": [
+        "cuentos-1",
+        "cuentos-2",
+        "cuentos-3",
+        "cuentos-4",
+        "cuentos-5"
+      ],
+      "cat": "Infantil",
+      "meta": "5 capítulos"
+    }
+  },
+  "pistas": {
+    "eco-1": {
+      "serie": "eco",
+      "titulo": "Señal perdida",
+      "marcador": "T1 · Cap. 1",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "eco-2": {
+      "serie": "eco",
+      "titulo": "La estación Kepler",
+      "marcador": "T1 · Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "eco-3": {
+      "serie": "eco",
+      "titulo": "Lo que dice el silencio",
+      "marcador": "T1 · Cap. 3",
+      "seg": 712,
+      "pos": 413,
+      "explicita": false,
+      "proximo": false
+    },
+    "eco-4": {
+      "serie": "eco",
+      "titulo": "Interferencia",
+      "marcador": "T1 · Cap. 4",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "eco-t2-1": {
+      "serie": "eco",
+      "titulo": "Órbita baja",
+      "marcador": "T2 · Cap. 1",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "eco-t2-2": {
+      "serie": "eco",
+      "titulo": "El último transmisor",
+      "marcador": "T2 · Cap. 2",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "noche-1": {
+      "serie": "noche",
+      "titulo": "La primera llamada",
+      "marcador": "Cap. 1",
+      "seg": 660,
+      "pos": 540,
+      "explicita": true,
+      "proximo": false
+    },
+    "noche-2": {
+      "serie": "noche",
+      "titulo": "Ojos en la ventana",
+      "marcador": "Cap. 2",
+      "seg": 720,
+      "pos": 0,
+      "explicita": true,
+      "proximo": false
+    },
+    "noche-3": {
+      "serie": "noche",
+      "titulo": "El sótano",
+      "marcador": "Cap. 3",
+      "seg": 660,
+      "pos": 0,
+      "explicita": true,
+      "proximo": false
+    },
+    "noche-4": {
+      "serie": "noche",
+      "titulo": "Frecuencia 13",
+      "marcador": "Cap. 4",
+      "seg": 720,
+      "pos": 0,
+      "explicita": true,
+      "proximo": false
+    },
+    "noche-5": {
+      "serie": "noche",
+      "titulo": "Amanecer",
+      "marcador": "Cap. 5",
+      "seg": 660,
+      "pos": 0,
+      "explicita": true,
+      "proximo": false
+    },
+    "expediente-1": {
+      "serie": "expediente",
+      "titulo": "El archivo olvidado",
+      "marcador": "Cap. 1",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "expediente-2": {
+      "serie": "expediente",
+      "titulo": "La testigo",
+      "marcador": "Cap. 2",
+      "seg": 780,
+      "pos": 0,
+      "explicita": true,
+      "proximo": false
+    },
+    "expediente-3": {
+      "serie": "expediente",
+      "titulo": "Calle 23",
+      "marcador": "Cap. 3",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "expediente-4": {
+      "serie": "expediente",
+      "titulo": "Coartadas",
+      "marcador": "Cap. 4",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "expediente-5": {
+      "serie": "expediente",
+      "titulo": "Lo que no se dijo",
+      "marcador": "Cap. 5",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-1": {
+      "serie": "modo",
+      "titulo": "Temporada nueva",
+      "marcador": "T1 · Cap. 1",
+      "seg": 900,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-2": {
+      "serie": "modo",
+      "titulo": "El jefe final",
+      "marcador": "T1 · Cap. 2",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-3": {
+      "serie": "modo",
+      "titulo": "Retro",
+      "marcador": "T1 · Cap. 3",
+      "seg": 900,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-t2-1": {
+      "serie": "modo",
+      "titulo": "Speedrun",
+      "marcador": "T2 · Cap. 1",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-t2-2": {
+      "serie": "modo",
+      "titulo": "Guardar partida",
+      "marcador": "T2 · Cap. 2",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "modo-t2-3": {
+      "serie": "modo",
+      "titulo": "Mundos abiertos",
+      "marcador": "T2 · Cap. 3",
+      "seg": 900,
+      "pos": 0,
+      "explicita": false,
+      "proximo": true
+    },
+    "cuenta-1": {
+      "serie": "cuenta",
+      "titulo": "Hora cero",
+      "marcador": "Cap. 1",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuenta-2": {
+      "serie": "cuenta",
+      "titulo": "El mensajero",
+      "marcador": "Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuenta-3": {
+      "serie": "cuenta",
+      "titulo": "Plan B",
+      "marcador": "Cap. 3",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuenta-4": {
+      "serie": "cuenta",
+      "titulo": "Sin salida",
+      "marcador": "Cap. 4",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuenta-5": {
+      "serie": "cuenta",
+      "titulo": "Medianoche",
+      "marcador": "Cap. 5",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuenta-6": {
+      "serie": "cuenta",
+      "titulo": "Últimos segundos",
+      "marcador": "Cap. 6",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "aldara-1": {
+      "serie": "aldara",
+      "titulo": "El libro en blanco",
+      "marcador": "T1 · Cap. 1",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "aldara-2": {
+      "serie": "aldara",
+      "titulo": "La academia",
+      "marcador": "T1 · Cap. 2",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "aldara-3": {
+      "serie": "aldara",
+      "titulo": "Runas",
+      "marcador": "T1 · Cap. 3",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "aldara-t2-1": {
+      "serie": "aldara",
+      "titulo": "El bosque de ceniza",
+      "marcador": "T2 · Cap. 1",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "aldara-t2-2": {
+      "serie": "aldara",
+      "titulo": "La biblioteca prohibida",
+      "marcador": "T2 · Cap. 2",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "frecuencia-1": {
+      "serie": "frecuencia",
+      "titulo": "Al aire",
+      "marcador": "Cap. 1",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "frecuencia-2": {
+      "serie": "frecuencia",
+      "titulo": "La llamada de las 3",
+      "marcador": "Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "frecuencia-3": {
+      "serie": "frecuencia",
+      "titulo": "Interferencias",
+      "marcador": "Cap. 3",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "frecuencia-4": {
+      "serie": "frecuencia",
+      "titulo": "Sin señal",
+      "marcador": "Cap. 4",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "frecuencia-5": {
+      "serie": "frecuencia",
+      "titulo": "En vivo",
+      "marcador": "Cap. 5",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "micro-1": {
+      "serie": "micro",
+      "titulo": "Primera vez",
+      "marcador": "Cap. 1",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "micro-2": {
+      "serie": "micro",
+      "titulo": "Taxi",
+      "marcador": "Cap. 2",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "micro-3": {
+      "serie": "micro",
+      "titulo": "La boda",
+      "marcador": "Cap. 3",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "micro-4": {
+      "serie": "micro",
+      "titulo": "Mudanza",
+      "marcador": "Cap. 4",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "micro-5": {
+      "serie": "micro",
+      "titulo": "Vecinos",
+      "marcador": "Cap. 5",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "respira-1": {
+      "serie": "respira",
+      "titulo": "Pausa de tres minutos",
+      "marcador": "Cap. 1",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "respira-2": {
+      "serie": "respira",
+      "titulo": "Dormir mejor",
+      "marcador": "Cap. 2",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "respira-3": {
+      "serie": "respira",
+      "titulo": "Ansiedad",
+      "marcador": "Cap. 3",
+      "seg": 540,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "respira-4": {
+      "serie": "respira",
+      "titulo": "Caminar",
+      "marcador": "Cap. 4",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "respira-5": {
+      "serie": "respira",
+      "titulo": "Gratitud",
+      "marcador": "Cap. 5",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "socrates-1": {
+      "serie": "socrates",
+      "titulo": "¿Qué es la justicia?",
+      "marcador": "Cap. 1",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "socrates-2": {
+      "serie": "socrates",
+      "titulo": "El método",
+      "marcador": "Cap. 2",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "socrates-3": {
+      "serie": "socrates",
+      "titulo": "La caverna",
+      "marcador": "Cap. 3",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "socrates-4": {
+      "serie": "socrates",
+      "titulo": "Virtud y poder",
+      "marcador": "Cap. 4",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "socrates-5": {
+      "serie": "socrates",
+      "titulo": "La última defensa",
+      "marcador": "Cap. 5",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "jaque-1": {
+      "serie": "jaque",
+      "titulo": "Apertura",
+      "marcador": "Cap. 1",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "jaque-2": {
+      "serie": "jaque",
+      "titulo": "El sacrificio",
+      "marcador": "Cap. 2",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "jaque-3": {
+      "serie": "jaque",
+      "titulo": "Medio juego",
+      "marcador": "Cap. 3",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "jaque-4": {
+      "serie": "jaque",
+      "titulo": "Enroque",
+      "marcador": "Cap. 4",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "jaque-5": {
+      "serie": "jaque",
+      "titulo": "Final",
+      "marcador": "Cap. 5",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "mente-1": {
+      "serie": "mente",
+      "titulo": "¿Por qué el cielo es azul?",
+      "marcador": "Cap. 1",
+      "seg": 540,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "mente-2": {
+      "serie": "mente",
+      "titulo": "El tamaño del universo",
+      "marcador": "Cap. 2",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "mente-3": {
+      "serie": "mente",
+      "titulo": "Cómo aprende el cerebro",
+      "marcador": "Cap. 3",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "mente-4": {
+      "serie": "mente",
+      "titulo": "Volcanes",
+      "marcador": "Cap. 4",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "mente-5": {
+      "serie": "mente",
+      "titulo": "El idioma de las abejas",
+      "marcador": "Cap. 5",
+      "seg": 540,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "telon-1": {
+      "serie": "telon",
+      "titulo": "La primera función",
+      "marcador": "Cap. 1",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "telon-2": {
+      "serie": "telon",
+      "titulo": "Efectos de sonido",
+      "marcador": "Cap. 2",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "telon-3": {
+      "serie": "telon",
+      "titulo": "El guion perdido",
+      "marcador": "Cap. 3",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "telon-4": {
+      "serie": "telon",
+      "titulo": "Doblaje",
+      "marcador": "Cap. 4",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "telon-5": {
+      "serie": "telon",
+      "titulo": "La última toma",
+      "marcador": "Cap. 5",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-1": {
+      "serie": "senales",
+      "titulo": "El primer bus",
+      "marcador": "T1 · Cap. 1",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-2": {
+      "serie": "senales",
+      "titulo": "Plaza de mercado",
+      "marcador": "T1 · Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-3": {
+      "serie": "senales",
+      "titulo": "Los lustrabotas",
+      "marcador": "T1 · Cap. 3",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-4": {
+      "serie": "senales",
+      "titulo": "Ciclovía",
+      "marcador": "T1 · Cap. 4",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-5": {
+      "serie": "senales",
+      "titulo": "La Séptima",
+      "marcador": "T1 · Cap. 5",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-6": {
+      "serie": "senales",
+      "titulo": "Tinto en la esquina",
+      "marcador": "T1 · Cap. 6",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-7": {
+      "serie": "senales",
+      "titulo": "Taxis de madrugada",
+      "marcador": "T1 · Cap. 7",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-8": {
+      "serie": "senales",
+      "titulo": "El vendedor de minutos",
+      "marcador": "T1 · Cap. 8",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-9": {
+      "serie": "senales",
+      "titulo": "La Candelaria",
+      "marcador": "T1 · Cap. 9",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-10": {
+      "serie": "senales",
+      "titulo": "Lluvia de abril",
+      "marcador": "T1 · Cap. 10",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-11": {
+      "serie": "senales",
+      "titulo": "Hora valle",
+      "marcador": "T1 · Cap. 11",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-12": {
+      "serie": "senales",
+      "titulo": "Los chanceros",
+      "marcador": "T1 · Cap. 12",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-13": {
+      "serie": "senales",
+      "titulo": "Plaza de Bolívar",
+      "marcador": "T1 · Cap. 13",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-14": {
+      "serie": "senales",
+      "titulo": "Panadería de barrio",
+      "marcador": "T1 · Cap. 14",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-15": {
+      "serie": "senales",
+      "titulo": "Monserrate",
+      "marcador": "T1 · Cap. 15",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-16": {
+      "serie": "senales",
+      "titulo": "Serenata",
+      "marcador": "T1 · Cap. 16",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-17": {
+      "serie": "senales",
+      "titulo": "Recicladores",
+      "marcador": "T1 · Cap. 17",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-18": {
+      "serie": "senales",
+      "titulo": "Mercado de pulgas",
+      "marcador": "T1 · Cap. 18",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-19": {
+      "serie": "senales",
+      "titulo": "Cine de barrio",
+      "marcador": "T1 · Cap. 19",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-20": {
+      "serie": "senales",
+      "titulo": "Biblioteca pública",
+      "marcador": "T1 · Cap. 20",
+      "seg": 600,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-21": {
+      "serie": "senales",
+      "titulo": "La estación de la Sabana",
+      "marcador": "T1 · Cap. 21",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-22": {
+      "serie": "senales",
+      "titulo": "Grafiti",
+      "marcador": "T1 · Cap. 22",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-23": {
+      "serie": "senales",
+      "titulo": "El último tranvía",
+      "marcador": "T1 · Cap. 23",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-24": {
+      "serie": "senales",
+      "titulo": "Fin de temporada",
+      "marcador": "T1 · Cap. 24",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-t2-1": {
+      "serie": "senales",
+      "titulo": "Hora pico",
+      "marcador": "T2 · Cap. 1",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-t2-2": {
+      "serie": "senales",
+      "titulo": "La ciudad que no duerme",
+      "marcador": "T2 · Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-t2-3": {
+      "serie": "senales",
+      "titulo": "Mercado central",
+      "marcador": "T2 · Cap. 3",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-t2-4": {
+      "serie": "senales",
+      "titulo": "Paradero 14",
+      "marcador": "T2 · Cap. 4",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "senales-t2-5": {
+      "serie": "senales",
+      "titulo": "Aguacero",
+      "marcador": "T2 · Cap. 5",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuentos-1": {
+      "serie": "cuentos",
+      "titulo": "El faro dormilón",
+      "marcador": "Cap. 1",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuentos-2": {
+      "serie": "cuentos",
+      "titulo": "La nube que no quería llover",
+      "marcador": "Cap. 2",
+      "seg": 660,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuentos-3": {
+      "serie": "cuentos",
+      "titulo": "El zorro y la luna",
+      "marcador": "Cap. 3",
+      "seg": 780,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuentos-4": {
+      "serie": "cuentos",
+      "titulo": "Un tren de estrellas",
+      "marcador": "Cap. 4",
+      "seg": 720,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    },
+    "cuentos-5": {
+      "serie": "cuentos",
+      "titulo": "La casa del árbol",
+      "marcador": "Cap. 5",
+      "seg": 840,
+      "pos": 0,
+      "explicita": false,
+      "proximo": false
+    }
+  },
+  "resenas": {
+    "noche": [
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 1 día",
+        "n": 5,
+        "texto": "La tercera llamada me dejó sin dormir. El final de cada capítulo es perfecto."
+      },
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 4 días",
+        "n": 4,
+        "texto": "Da miedo de verdad. La voz de la operadora es lo mejor."
+      }
+    ],
+    "expediente": [
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 2 días",
+        "n": 5,
+        "texto": "Parece un documental. Las entrevistas están muy bien editadas."
+      },
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 1 semana",
+        "n": 5,
+        "texto": "Escuché los cinco capítulos de una sentada."
+      }
+    ],
+    "modo": [
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 3 días",
+        "n": 4,
+        "texto": "El capítulo de juegos retro me trajo muchos recuerdos."
+      },
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 1 semana",
+        "n": 5,
+        "texto": "Saben de lo que hablan y se nota que disfrutan hacerlo."
+      }
+    ],
+    "cuenta": [
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 1 día",
+        "n": 5,
+        "texto": "El reloj de fondo te pone nervioso desde el primer minuto."
+      },
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 6 días",
+        "n": 4,
+        "texto": "Buen ritmo. Plan B es el mejor capítulo."
+      }
+    ],
+    "aldara": [
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 2 días",
+        "n": 5,
+        "texto": "La música original es hermosa. Doce voces y ninguna sobra."
+      },
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 5 días",
+        "n": 5,
+        "texto": "La biblioteca prohibida es el mejor capítulo hasta ahora."
+      }
+    ],
+    "frecuencia": [
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 1 día",
+        "n": 5,
+        "texto": "Tierna sin ser empalagosa. La llamada de las 3 me hizo llorar."
+      },
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 4 días",
+        "n": 4,
+        "texto": "Me gusta que todo pase en la cabina de radio."
+      }
+    ],
+    "micro": [
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 2 días",
+        "n": 5,
+        "texto": "Lo del taxi me pasó igualito. Me reí solo en el bus."
+      },
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 1 semana",
+        "n": 4,
+        "texto": "Divertido, aunque La boda se alarga un poco."
+      }
+    ],
+    "respira": [
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 1 día",
+        "n": 5,
+        "texto": "Uso «Dormir mejor» todas las noches."
+      },
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 3 días",
+        "n": 5,
+        "texto": "Capítulos cortos y una voz muy tranquila."
+      }
+    ],
+    "socrates": [
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 3 días",
+        "n": 5,
+        "texto": "La caverna explicada con ejemplos de redes sociales. Muy bueno."
+      },
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 1 semana",
+        "n": 4,
+        "texto": "Invitados muy buenos, aunque a veces se van por las ramas."
+      }
+    ],
+    "jaque": [
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 2 días",
+        "n": 4,
+        "texto": "Historias reales de fundadores sin el discurso motivacional de siempre."
+      },
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 1 semana",
+        "n": 5,
+        "texto": "El sacrificio es una clase de negocios en 37 minutos."
+      }
+    ],
+    "mente": [
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 1 día",
+        "n": 5,
+        "texto": "Lo escucho con mi sobrina y las dos aprendemos."
+      },
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 5 días",
+        "n": 4,
+        "texto": "El de las abejas es increíble."
+      }
+    ],
+    "telon": [
+      {
+        "foto": "img/retrato-07.webp",
+        "nombre": "Tomás Arango",
+        "cuando": "Hace 3 días",
+        "n": 5,
+        "texto": "Nunca había pensado en cómo se hacen los efectos de sonido."
+      },
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 1 semana",
+        "n": 4,
+        "texto": "Ojalá hagan una temporada solo de doblaje."
+      }
+    ],
+    "senales": [
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 3 h",
+        "n": 5,
+        "texto": "El paisaje sonoro de la lluvia en el centro me erizó la piel. Se nota el trabajo de campo."
+      },
+      {
+        "foto": "img/retrato-11.webp",
+        "nombre": "Camila Torres",
+        "cuando": "Hace 3 días",
+        "n": 5,
+        "texto": "Nunca había pensado en todas las historias que pasan en un paradero. Hermoso."
+      }
+    ],
+    "cuentos": [
+      {
+        "foto": "img/retrato-12.webp",
+        "nombre": "Julián Pérez",
+        "cuando": "Hace 2 días",
+        "n": 5,
+        "texto": "Mi hijo se duerme antes de que termine el faro dormilón."
+      },
+      {
+        "foto": "img/retrato-15.webp",
+        "nombre": "Sara Gómez",
+        "cuando": "Hace 1 semana",
+        "n": 5,
+        "texto": "La música es suavecita y los cuentos no asustan."
+      }
+    ]
+  },
+  "traducciones": {
+    "eco": {
+      "Inglés": {
+        "titulo": "The Echo of the Void",
+        "sinopsis": "A listening station at the edge of the solar system picks up a signal that repeats your name. Audio fiction in two seasons, recorded in binaural sound.",
+        "caps": {
+          "eco-1": "Lost Signal",
+          "eco-2": "Kepler Station",
+          "eco-3": "What the Silence Says",
+          "eco-4": "Interference",
+          "eco-t2-1": "Low Orbit",
+          "eco-t2-2": "The Last Transmitter"
+        }
+      },
+      "Portugués": {
+        "titulo": "O Eco do Vazio",
+        "sinopsis": "Uma estação de escuta na borda do sistema solar capta um sinal que repete o seu nome. Ficção sonora em duas temporadas, gravada em áudio binaural.",
+        "caps": {
+          "eco-1": "Sinal perdido",
+          "eco-2": "A estação Kepler",
+          "eco-3": "O que o silêncio diz",
+          "eco-4": "Interferência",
+          "eco-t2-1": "Órbita baixa",
+          "eco-t2-2": "O último transmissor"
+        }
+      }
+    },
+    "noche": {
+      "Inglés": {
+        "titulo": "The Red Night",
+        "sinopsis": "Each chapter is a call to an emergency line that should never have existed. Listen with the lights on.",
+        "caps": {
+          "noche-1": "The First Call",
+          "noche-2": "Eyes at the Window",
+          "noche-3": "The Basement",
+          "noche-4": "Frequency 13",
+          "noche-5": "Daybreak"
+        }
+      }
+    },
+    "modo": {
+      "Portugués": {
+        "titulo": "Modo Jogador",
+        "sinopsis": "Videogames, quadrinhos e cultura digital sem filtro. Toda semana, as notícias e as histórias por trás do que jogamos.",
+        "caps": {
+          "modo-1": "Temporada nova",
+          "modo-2": "O chefão final",
+          "modo-3": "Retrô",
+          "modo-t2-1": "Speedrun",
+          "modo-t2-2": "Salvar o jogo",
+          "modo-t2-3": "Mundos abertos"
+        }
+      }
+    },
+    "cuenta": {
+      "Inglés": {
+        "titulo": "Countdown",
+        "sinopsis": "Twelve hours, one city and a clock no one can stop. A real-time thriller performed by a full cast.",
+        "caps": {
+          "cuenta-1": "Zero Hour",
+          "cuenta-2": "The Messenger",
+          "cuenta-3": "Plan B",
+          "cuenta-4": "No Way Out",
+          "cuenta-5": "Midnight",
+          "cuenta-6": "Final Seconds"
+        }
+      }
+    },
+    "aldara": {
+      "Inglés": {
+        "titulo": "The Aldara Chronicles",
+        "sinopsis": "A book that writes itself and an apprentice who should not be able to read it. Epic fantasy with an original score and a cast of twelve voices.",
+        "caps": {
+          "aldara-1": "The Blank Book",
+          "aldara-2": "The Academy",
+          "aldara-3": "Runes",
+          "aldara-t2-1": "The Ash Forest",
+          "aldara-t2-2": "The Forbidden Library"
+        }
+      },
+      "Francés": {
+        "titulo": "Les Chroniques d’Aldara",
+        "sinopsis": "Un livre qui s’écrit tout seul et une apprentie qui ne devrait pas pouvoir le lire. Fantasy épique avec une musique originale et une distribution de douze voix.",
+        "caps": {
+          "aldara-1": "Le Livre blanc",
+          "aldara-2": "L’Académie",
+          "aldara-3": "Les Runes",
+          "aldara-t2-1": "La Forêt de cendres",
+          "aldara-t2-2": "La Bibliothèque interdite"
+        }
+      }
+    },
+    "respira": {
+      "Inglés": {
+        "titulo": "Breathe Deep",
+        "sinopsis": "Guided meditations and conversations about rest, anxiety and habits. Short chapters for any moment of the day.",
+        "caps": {
+          "respira-1": "A Three-Minute Pause",
+          "respira-2": "Sleep Better",
+          "respira-3": "Anxiety",
+          "respira-4": "Walking",
+          "respira-5": "Gratitude"
+        }
+      },
+      "Italiano": {
+        "titulo": "Respira Profondamente",
+        "sinopsis": "Meditazioni guidate e conversazioni su riposo, ansia e abitudini. Capitoli brevi per ogni momento della giornata.",
+        "caps": {
+          "respira-1": "Una pausa di tre minuti",
+          "respira-2": "Dormire meglio",
+          "respira-3": "Ansia",
+          "respira-4": "Camminare",
+          "respira-5": "Gratitudine"
+        }
+      }
+    },
+    "socrates": {
+      "Alemán": {
+        "titulo": "Gespräche mit Sokrates",
+        "sinopsis": "Alte Fragen für moderne Probleme. Jedes Kapitel stellt eine klassische Idee mit Gästen von heute auf die Probe.",
+        "caps": {
+          "socrates-1": "Was ist Gerechtigkeit?",
+          "socrates-2": "Die Methode",
+          "socrates-3": "Das Höhlengleichnis",
+          "socrates-4": "Tugend und Macht",
+          "socrates-5": "Die letzte Verteidigung"
+        }
+      }
+    },
+    "jaque": {
+      "Inglés": {
+        "titulo": "King in Check",
+        "sinopsis": "Strategy, money and tough decisions told by the people who made them. Interviews with Latin American founders.",
+        "caps": {
+          "jaque-1": "Opening",
+          "jaque-2": "The Sacrifice",
+          "jaque-3": "Middlegame",
+          "jaque-4": "Castling",
+          "jaque-5": "Endgame"
+        }
+      }
+    },
+    "cuentos": {
+      "Inglés": {
+        "titulo": "Lights-Out Stories",
+        "sinopsis": "Short, calm stories for bedtime, with soft music and voices that slow things down.",
+        "caps": {
+          "cuentos-1": "The Sleepy Lighthouse",
+          "cuentos-2": "The Cloud That Didn’t Want to Rain",
+          "cuentos-3": "The Fox and the Moon"
+        }
+      }
+    }
+  },
+  "encuesta": [
+    {
+      "t": "Originalidad de tus historias",
+      "obligatoria": true,
+      "p": "¿Confirmas que todos los textos y guiones que conviertas en audio dentro de la aplicación son de tu autoría original (o libres de derechos de terceros)?"
+    },
+    {
+      "t": "Uso ético de las voces y efectos de IA",
+      "obligatoria": true,
+      "p": "¿Te comprometes a utilizar la generación de texto a voz, las voces neuronales y los efectos IA únicamente para contenido lícito, sin suplantar la identidad de personas reales ni generar difamación o fraude?"
+    },
+    {
+      "t": "Exclusividad del audio IA en la plataforma",
+      "obligatoria": true,
+      "p": "Conservas el 100 % de la propiedad sobre tus guiones escritos, pero ¿aceptas que los archivos de audio generados con nuestra IA se alojen de forma exclusiva dentro del catálogo completo de pódcasts de la app (permitiendo su reproducción con anuncios en el plan gratuito y su descarga offline en planes habilitados)?"
+    },
+    {
+      "t": "Oportunidades con terceros (TV, Cine, Streaming y Marcas)",
+      "obligatoria": false,
+      "p": "Dado que protegemos tu privacidad y no mostramos tus datos en la app, ¿autorizas a la plataforma a actuar como tu representante oficial y contactarte al correo de tu cuenta si productoras (como Netflix), editoriales o patrocinadores nos escriben para adaptar o adquirir tu serie (aplicando una comisión de agencia del 20 % solo si se concreta un negocio)?"
+    },
+    {
+      "t": "Contenido restringido por mayoría de edad",
+      "obligatoria": true,
+      "p": "Si tus episodios incluyen lenguaje explícito, violencia o temas para adultos, ¿te comprometes a marcar la casilla de «Contenido Maduro (Mayoría de edad legal según el país)» antes de su publicación?"
+    }
+  ],
+  "sugeridas": {
+    "Historia y Filosofía": [
+      "#Historia",
+      "#Filosofía",
+      "#Debate",
+      "#Ciudad",
+      "#Memoria"
+    ],
+    "Noticias y Actualidad": [
+      "#Actualidad",
+      "#Ciudad",
+      "#Entrevistas",
+      "#Crónica",
+      "#Bogotá"
+    ],
+    "Educación": [
+      "#Aprendizaje",
+      "#Idiomas",
+      "#Ciencia",
+      "#Estudio",
+      "#Aula"
+    ],
+    "Infantil": [
+      "#Cuentos",
+      "#Sueño",
+      "#Fábulas",
+      "#Animales",
+      "#Familia"
+    ],
+    "Arte y Entretenimiento": [
+      "#Cine",
+      "#Teatro",
+      "#Música",
+      "#Entrevistas",
+      "#Cultura"
+    ],
+    "Ciencia Ficción": [
+      "#Espacio",
+      "#Futuro",
+      "#Misterio",
+      "#Distopía",
+      "#Robots"
+    ],
+    "Terror": [
+      "#Miedo",
+      "#Leyendas",
+      "#Paranormal",
+      "#Suspenso",
+      "#Noche"
+    ],
+    "Romance": [
+      "#Amor",
+      "#Drama",
+      "#Relaciones",
+      "#Cartas",
+      "#Radio"
+    ],
+    "Fantasía": [
+      "#Magia",
+      "#Reinos",
+      "#Aventura",
+      "#Dragones",
+      "#Épica"
+    ],
+    "Suspenso": [
+      "#Thriller",
+      "#Misterio",
+      "#Giros",
+      "#Intriga",
+      "#Secretos"
+    ],
+    "Comedia": [
+      "#Humor",
+      "#Improvisación",
+      "#Anécdotas",
+      "#Sátira",
+      "#Risas"
+    ],
+    "Crimen": [
+      "#TrueCrime",
+      "#Investigación",
+      "#Casos",
+      "#Justicia",
+      "#Misterio"
+    ],
+    "Cultura Geek": [
+      "#Videojuegos",
+      "#Cómics",
+      "#Tecnología",
+      "#Retro",
+      "#Series"
+    ],
+    "Salud, Fitness y Bienestar": [
+      "#Meditación",
+      "#Sueño",
+      "#Hábitos",
+      "#Respiración",
+      "#Calma"
+    ],
+    "Negocios y Finanzas": [
+      "#Emprendimiento",
+      "#Finanzas",
+      "#Liderazgo",
+      "#Startups",
+      "#Ahorro"
+    ]
+  }
+}

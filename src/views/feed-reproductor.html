@@ -1,0 +1,281 @@
+<template id="pr-v-busqueda"><div class="rm-raiz rm-oyente rm-pantalla rm-pantalla--con-nav rm-pantalla--alta">
+<div aria-hidden="true" class="rm-sistema"><span class="rm-sistema__hora">9:41</span><span class="rm-sistema__iconos"><svg fill="currentColor" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg><svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewbox="0 0 17 12" width="17"><path d="M1.5 4.3a10 10 0 0 1 14 0"></path><path d="M4.2 7.1a6.2 6.2 0 0 1 8.6 0"></path><path d="M6.9 9.9a2.4 2.4 0 0 1 3.2 0"></path></svg><svg height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity=".4" rx="3.6" stroke="currentColor" width="23" x="0.5" y="0.5"></rect><rect fill="currentColor" height="8.6" rx="2" width="19.6" x="2.2" y="2.2"></rect><path d="M25 4.4v4.2c.8-.3 1.4-1.1 1.4-2.1S25.8 4.7 25 4.4Z" fill="currentColor" opacity=".45"></path></svg></span></div>
+<header class="rm-encabezado">
+<span aria-label="Rumoria" class="rm-logo" role="img"><svg aria-hidden="true" class="rm-iso" focusable="false" viewbox="0 0 48 48"><path class="rm-iso__eco" d="M1.50 46.50V42.72A3.78 3.78 0 0 1 5.28 38.94A3.78 3.78 0 0 1 9.06 42.72A3.78 3.78 0 0 1 5.28 46.50Z"></path><path class="rm-iso__eco" d="M9.73 38.27V31.55A6.72 6.72 0 0 1 16.45 24.83A6.72 6.72 0 0 1 23.17 31.55A6.72 6.72 0 0 1 16.45 38.27Z"></path><path class="rm-iso__mayor" d="M22.98 25.02V13.26A11.76 11.76 0 0 1 34.74 1.50A11.76 11.76 0 0 1 46.50 13.26A11.76 11.76 0 0 1 34.74 25.02Z"></path></svg><span aria-hidden="true" class="rm-logo__nombre marca">Rumoria</span></span>
+<div class="rm-encabezado__acciones">
+<button aria-label="Notificaciones" class="rm-boton-icono" data-capa="notificaciones" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></button>
+<button aria-label="Perfil" class="rm-boton-icono rm-boton-icono--avatar" data-ir="perfil" type="button"><img alt="" data-avatar-propio="" src="img/retrato-21.webp"/></button>
+</div>
+</header>
+<h1 class="rm-titulo titulo-pantalla">Explorar</h1>
+<main class="rm-explorar">
+<form action="#" class="rm-buscador" onsubmit="return false" role="search">
+<label class="rm-oculto" for="bus-Valeria">Buscar series, categorías y creadores</label>
+<div class="rm-campo__control" data-estado="foco"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg><input autocomplete="off" class="rm-campo__entrada cuerpo" enterkeyhint="search" id="bus-Valeria" placeholder="Título, categoría, creador o @usuario" type="search" value="Valeria"/><button aria-label="Borrar la búsqueda" class="rm-buscador__limpiar" data-reemplazar="explorar" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+</form>
+<div aria-live="polite" class="rm-resultados">
+<section aria-labelledby="res-creadores" class="rm-grupo">
+<h2 class="rm-grupo__titulo antetitulo" id="res-creadores">Creadores · 1</h2>
+<div class="rm-item">
+<span aria-hidden="true" class="rm-avatar rm-avatar--img"><img alt="" src="img/retrato-04.webp"/></span>
+<span class="rm-item__texto"><a class="rm-item__enlace rm-item__titulo cuerpo-fuerte" data-ir="perfil-publico" href="#">Valeria Ríos</a><span class="rm-item__meta pie">@valeriarios · 18,4 k seguidores</span></span>
+<button aria-pressed="true" class="rm-boton rm-boton--secundario rm-boton--pequeno boton" data-accion="seguir" data-nombre="Valeria Ríos" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>Siguiendo</button>
+</div>
+</section>
+<section aria-labelledby="res-series" class="rm-grupo">
+<h2 class="rm-grupo__titulo antetitulo" id="res-series">Series · 1</h2>
+<div class="rm-item">
+<img alt="" class="rm-item__portada" src="img/portada-noche-roja.webp"/>
+<span class="rm-item__texto"><span class="rm-titulo-linea"><a class="rm-item__enlace rm-item__titulo titulo-serie" data-ir="detalle-noche" href="#">La Noche Roja</a><span aria-label="Explícito" class="rm-explicito pie-fuerte" role="img">E</span></span><span class="rm-item__meta metadato">Valeria Ríos · 5 capítulos</span></span>
+<span class="rm-item__fin"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></span>
+</div>
+</section>
+</div>
+</main>
+<div aria-hidden="true" class="pr-hueco-dock"></div></div></template>
+
+<template id="pr-v-inicio"><div class="rm-raiz rm-oyente rm-pantalla rm-pantalla--inicio">
+<div aria-hidden="true" class="rm-sistema"><span class="rm-sistema__hora">9:41</span><span class="rm-sistema__iconos"><svg fill="currentColor" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg><svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewbox="0 0 17 12" width="17"><path d="M1.5 4.3a10 10 0 0 1 14 0"></path><path d="M4.2 7.1a6.2 6.2 0 0 1 8.6 0"></path><path d="M6.9 9.9a2.4 2.4 0 0 1 3.2 0"></path></svg><svg height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity=".4" rx="3.6" stroke="currentColor" width="23" x="0.5" y="0.5"></rect><rect fill="currentColor" height="8.6" rx="2" width="19.6" x="2.2" y="2.2"></rect><path d="M25 4.4v4.2c.8-.3 1.4-1.1 1.4-2.1S25.8 4.7 25 4.4Z" fill="currentColor" opacity=".45"></path></svg></span></div>
+<header class="rm-encabezado">
+<span aria-label="Rumoria" class="rm-logo" role="img"><svg aria-hidden="true" class="rm-iso" focusable="false" viewbox="0 0 48 48"><path class="rm-iso__eco" d="M1.50 46.50V42.72A3.78 3.78 0 0 1 5.28 38.94A3.78 3.78 0 0 1 9.06 42.72A3.78 3.78 0 0 1 5.28 46.50Z"></path><path class="rm-iso__eco" d="M9.73 38.27V31.55A6.72 6.72 0 0 1 16.45 24.83A6.72 6.72 0 0 1 23.17 31.55A6.72 6.72 0 0 1 16.45 38.27Z"></path><path class="rm-iso__mayor" d="M22.98 25.02V13.26A11.76 11.76 0 0 1 34.74 1.50A11.76 11.76 0 0 1 46.50 13.26A11.76 11.76 0 0 1 34.74 25.02Z"></path></svg><span aria-hidden="true" class="rm-logo__nombre marca">Rumoria</span></span>
+<div class="rm-encabezado__acciones">
+<button aria-label="Notificaciones" class="rm-boton-icono" data-capa="notificaciones" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></button>
+<button aria-label="Perfil" class="rm-boton-icono rm-boton-icono--avatar" data-ir="perfil" type="button"><img alt="" data-avatar-propio="" src="img/retrato-21.webp"/></button>
+</div>
+</header>
+<div class="rm-cuenta pie"><span>Datos de prueba</span><span>Plan Gratuito</span></div>
+<main class="rm-inicio">
+<h1 class="rm-oculto">Inicio</h1>
+<section class="rm-destacados" aria-roledescription="carrusel" aria-labelledby="inicio-destacados">
+<h2 class="rm-oculto" id="inicio-destacados">Destacados</h2>
+<div class="rm-destacados__pista">
+<article class="rm-ficha" aria-roledescription="diapositiva" aria-label="1 de 5" data-ir="detalle-aldara">
+  <img class="rm-ficha__arte" src="img/portada-cronicas-de-aldara.webp" alt="" style="--foco: 22%">
+  <div class="rm-ficha__cuerpo">
+    <p class="rm-ficha__antetitulo antetitulo"><span class="rm-ficha__insignia">ORIGINAL</span><span class="rm-ficha__categoria pie">Fantasía · 2 temporadas</span></p>
+    <h3 class="rm-ficha__titulo titulo-pantalla">Crónicas de Aldara</h3>
+    <p class="rm-autoria"><span class="rm-avatar rm-avatar--s rm-avatar--img" aria-hidden="true"><img src="img/retrato-rumoria.webp" alt=""></span><span class="metadato-fuerte">Rumoria Original</span></p>
+    <p class="rm-ficha__sinopsis cuerpo">Un libro que se escribe solo y una aprendiz que no debería poder leerlo. Fantasía épica con música original y un elenco de doce voces.</p>
+    <div class="rm-ficha__acciones">
+      <button class="rm-boton rm-boton--principal boton" type="button" data-accion="pista" data-pista="aldara-1"><svg class="rm-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>Reproducir · T1 · Cap. 1</button>
+      <button class="rm-boton-icono rm-boton-icono--grande" type="button" aria-pressed="false" aria-label="Guardar en tu Biblioteca" data-accion="guardar" data-serie="aldara"><svg class="rm-icono rm-icono--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
+    </div>
+  </div>
+</article>
+<article class="rm-ficha" aria-roledescription="diapositiva" aria-label="2 de 5" data-ir="detalle-noche">
+  <img class="rm-ficha__arte" src="img/portada-noche-roja.webp" alt="" style="--foco: 18%">
+  <div class="rm-ficha__cuerpo">
+    <p class="rm-ficha__antetitulo antetitulo"><span class="rm-ficha__insignia">ESTRENO</span><span class="rm-explicito pie-fuerte" role="img" aria-label="Explícito">E</span><span class="rm-ficha__categoria pie">Terror · 5 capítulos</span></p>
+    <h3 class="rm-ficha__titulo titulo-pantalla">La Noche Roja</h3>
+    <p class="rm-autoria"><span class="rm-avatar rm-avatar--s rm-avatar--img" aria-hidden="true"><img src="img/retrato-04.webp" alt=""></span><span class="metadato-fuerte">Valeria Ríos</span></p>
+    <p class="rm-ficha__sinopsis cuerpo">Cada capítulo es una llamada a una línea de emergencias que nunca debió existir. Escúchalo con las luces encendidas.</p>
+    <div class="rm-ficha__acciones">
+      <button class="rm-boton rm-boton--principal boton" type="button" data-accion="pista" data-pista="noche-1" data-explicita=""><svg class="rm-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>Continuar · Cap. 1</button>
+      <button class="rm-boton-icono rm-boton-icono--grande" type="button" aria-pressed="false" aria-label="Guardar en tu Biblioteca" data-accion="guardar" data-serie="noche"><svg class="rm-icono rm-icono--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
+    </div>
+  </div>
+</article>
+<article class="rm-ficha" aria-roledescription="diapositiva" aria-label="3 de 5" data-ir="detalle-expediente">
+  <img class="rm-ficha__arte" src="img/portada-expediente-23.webp" alt="" style="--foco: 18%">
+  <div class="rm-ficha__cuerpo">
+    <p class="rm-ficha__antetitulo antetitulo"><span class="rm-ficha__insignia">DESTACADO</span><span class="rm-ficha__categoria pie">Crimen · 5 capítulos</span></p>
+    <h3 class="rm-ficha__titulo titulo-pantalla">Expediente 23</h3>
+    <p class="rm-autoria"><span aria-hidden="true" class="rm-avatar rm-avatar--s rm-avatar--img"><img alt="" src="img/retrato-02.webp"/></span><span class="metadato-fuerte">Ana Ríos</span></p>
+    <p class="rm-ficha__sinopsis cuerpo">Una periodista reabre el caso de una desaparición en Medellín veinte años después. Entrevistas, archivos y pistas que nadie siguió.</p>
+    <div class="rm-ficha__acciones">
+      <button class="rm-boton rm-boton--principal boton" type="button" data-accion="pista" data-pista="expediente-1"><svg class="rm-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>Reproducir · Cap. 1</button>
+      <button class="rm-boton-icono rm-boton-icono--grande" type="button" aria-pressed="true" aria-label="Guardada en tu Biblioteca" data-accion="guardar" data-serie="expediente"><svg class="rm-icono rm-icono--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/><path d="m9 10 2 2 4-4"/></svg></button>
+    </div>
+  </div>
+</article>
+<article class="rm-ficha" aria-roledescription="diapositiva" aria-label="4 de 5" data-ir="detalle-frecuencia">
+  <img class="rm-ficha__arte" src="img/portada-frecuencia-del-corazon.webp" alt="" style="--foco: 22%">
+  <div class="rm-ficha__cuerpo">
+    <p class="rm-ficha__antetitulo antetitulo"><span class="rm-ficha__insignia">ESTRENO</span><span class="rm-ficha__categoria pie">Romance · 5 capítulos</span></p>
+    <h3 class="rm-ficha__titulo titulo-pantalla">Frecuencia del Corazón</h3>
+    <p class="rm-autoria"><span class="rm-avatar rm-avatar--s rm-avatar--img" aria-hidden="true"><img src="img/retrato-11.webp" alt=""></span><span class="metadato-fuerte">Camila Torres</span></p>
+    <p class="rm-ficha__sinopsis cuerpo">Una locutora de madrugada y un oyente que llama siempre a la misma hora. Una historia de amor contada por la radio.</p>
+    <div class="rm-ficha__acciones">
+      <button class="rm-boton rm-boton--principal boton" type="button" data-accion="pista" data-pista="frecuencia-1"><svg class="rm-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>Reproducir · Cap. 1</button>
+      <button class="rm-boton-icono rm-boton-icono--grande" type="button" aria-pressed="false" aria-label="Guardar en tu Biblioteca" data-accion="guardar" data-serie="frecuencia"><svg class="rm-icono rm-icono--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
+    </div>
+  </div>
+</article>
+<article class="rm-ficha" aria-roledescription="diapositiva" aria-label="5 de 5" data-ir="detalle-jaque">
+  <img class="rm-ficha__arte" src="img/portada-jaque-al-rey.webp" alt="" style="--foco: 24%">
+  <div class="rm-ficha__cuerpo">
+    <p class="rm-ficha__antetitulo antetitulo"><span class="rm-ficha__insignia">DESTACADO</span><span class="rm-ficha__categoria pie">Negocios y Finanzas · 5 capítulos</span></p>
+    <h3 class="rm-ficha__titulo titulo-pantalla">Jaque al Rey</h3>
+    <p class="rm-autoria"><span class="rm-avatar rm-avatar--s rm-avatar--img" aria-hidden="true"><img src="img/retrato-26.webp" alt=""></span><span class="metadato-fuerte">Daniel Cárdenas</span></p>
+    <p class="rm-ficha__sinopsis cuerpo">Estrategia, dinero y decisiones difíciles contadas por quienes las tomaron. Entrevistas con fundadores latinoamericanos.</p>
+    <div class="rm-ficha__acciones">
+      <button class="rm-boton rm-boton--principal boton" type="button" data-accion="pista" data-pista="jaque-1"><svg class="rm-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg>Reproducir · Cap. 1</button>
+      <button class="rm-boton-icono rm-boton-icono--grande" type="button" aria-pressed="false" aria-label="Guardar en tu Biblioteca" data-accion="guardar" data-serie="jaque"><svg class="rm-icono rm-icono--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg></button>
+    </div>
+  </div>
+</article>
+</div>
+<div class="rm-destacados__segmentos" role="group" aria-label="Elegir destacado"><button class="rm-destacados__segmento" type="button" aria-current="true" aria-label="Crónicas de Aldara, 1 de 5" data-accion="destacado" data-n="0"><span class="rm-destacados__barra"><span class="rm-destacados__lleno"></span></span></button><button class="rm-destacados__segmento" type="button" aria-label="La Noche Roja, 2 de 5" data-accion="destacado" data-n="1"><span class="rm-destacados__barra"><span class="rm-destacados__lleno"></span></span></button><button class="rm-destacados__segmento" type="button" aria-label="Expediente 23, 3 de 5" data-accion="destacado" data-n="2"><span class="rm-destacados__barra"><span class="rm-destacados__lleno"></span></span></button><button class="rm-destacados__segmento" type="button" aria-label="Frecuencia del Corazón, 4 de 5" data-accion="destacado" data-n="3"><span class="rm-destacados__barra"><span class="rm-destacados__lleno"></span></span></button><button class="rm-destacados__segmento" type="button" aria-label="Jaque al Rey, 5 de 5" data-accion="destacado" data-n="4"><span class="rm-destacados__barra"><span class="rm-destacados__lleno"></span></span></button></div>
+</section>
+<section aria-labelledby="inicio-continuar" class="rm-seccion" data-seccion-continuar="">
+<div class="rm-seccion__cabecera"><h2 class="titulo-seccion" id="inicio-continuar">Continuar escuchando</h2><span class="rm-seccion__nota metadato" data-continuar-cuenta="">1 episodio</span></div>
+<ul aria-labelledby="inicio-continuar" class="rm-continuar-lista rm-continuar-lista--una" data-continuar="">
+<li><a aria-label="Continuar «Lo que dice el silencio», El Eco del Vacío, temporada 1, capítulo 3. Quedan 5 minutos." class="rm-continuar" data-accion="pista" data-generada="" data-pista="eco-3" href="#">
+<span class="rm-continuar__portada"><img alt="" src="img/portada-eco-del-vacio.webp"/><span class="rm-continuar__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></span></span>
+<span class="rm-continuar__texto">
+<span class="rm-continuar__capitulo cuerpo-fuerte">Lo que dice el silencio</span>
+<span class="rm-continuar__meta"><span class="rm-marcador pie-fuerte">T1 · Cap. 3</span><span class="rm-continuar__serie pie">El Eco del Vacío</span><span class="rm-continuar__resta tiempo" data-resta="eco-3">Quedan 5 min</span></span>
+</span>
+<span aria-label="Progreso del capítulo" aria-valuemax="100" aria-valuemin="0" aria-valuenow="58" class="rm-progreso" role="progressbar"><span class="rm-progreso__valor" data-progreso="eco-3" style="width:58%"></span></span>
+</a></li>
+</ul>
+</section>
+<section aria-labelledby="inicio-tendencias" class="rm-seccion">
+<div class="rm-seccion__cabecera"><h2 class="titulo-seccion" id="inicio-tendencias">Tendencias</h2><span class="rm-seccion__nota metadato">Esta semana</span></div>
+<div class="rm-rejilla-2">
+<a class="rm-serie" data-ir="detalle-expediente" href="#">
+<img alt="" class="rm-serie__portada" src="img/portada-expediente-23.webp"/>
+<span class="rm-serie__titulo titulo-serie">Expediente 23</span>
+<span class="rm-serie__meta pie">Ana Ríos · Crimen</span>
+<span class="rm-serie__meta pie">5 capítulos</span>
+</a>
+<a class="rm-serie" data-ir="detalle-modo" href="#">
+<img alt="" class="rm-serie__portada" src="img/portada-modo-jugador.webp"/>
+<span class="rm-serie__titulo titulo-serie">Modo Jugador</span>
+<span class="rm-serie__meta pie">Diego Torres · Cultura Geek</span>
+<span class="rm-serie__meta pie">2 temporadas</span>
+</a>
+</div>
+</section>
+<section aria-labelledby="inicio-creadores" class="rm-seccion">
+<h2 class="titulo-seccion" id="inicio-creadores">Creadores en tendencia</h2>
+<ul class="rm-creadores">
+<li><a class="rm-creador" data-ir="perfil-lucia" href="#"><span aria-hidden="true" class="rm-avatar rm-avatar--img"><img alt="" src="img/retrato-10.webp"/></span><span class="rm-creador__nombre metadato-fuerte">Lucía Vega</span><span class="rm-creador__tema pie">9,7 k seguidores</span></a></li>
+<li><a class="rm-creador" data-ir="perfil-ana" href="#"><span aria-hidden="true" class="rm-avatar rm-avatar--img"><img alt="" src="img/retrato-02.webp"/></span><span class="rm-creador__nombre metadato-fuerte">Ana Ríos</span><span class="rm-creador__tema pie">8,8 k seguidores</span></a></li>
+<li><a class="rm-creador" data-ir="perfil-diego" href="#"><span aria-hidden="true" class="rm-avatar rm-avatar--img"><img alt="" src="img/retrato-01.webp"/></span><span class="rm-creador__nombre metadato-fuerte">Diego Torres</span><span class="rm-creador__tema pie">11,3 k seguidores</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="inicio-recomendados" class="rm-seccion" data-seccion-recomendados="">
+<h2 class="titulo-seccion" id="inicio-recomendados">Recomendados para ti</h2>
+<div class="rm-panel" data-recomendados="">
+<a class="rm-fila" data-ir="detalle-cuenta" href="#">
+<img alt="" class="rm-fila__portada" src="img/portada-cuenta-regresiva.webp"/>
+<span class="rm-fila__texto">
+<span class="titulo-serie">Cuenta Regresiva</span>
+<span class="rm-fila__meta metadato">Martín Ferrer · Suspenso</span>
+<span class="rm-fila__meta pie">6 capítulos</span>
+</span>
+<svg aria-hidden="true" class="rm-icono rm-fila__flecha" focusable="false" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg>
+</a>
+</div>
+</section>
+</main>
+<div aria-hidden="true" class="pr-hueco-dock"></div></div></template>
+
+<template id="pr-v-reproductor"><div class="rm-raiz rm-oyente rm-pantalla rm-pantalla--reproductor">
+<div aria-hidden="true" class="rm-sistema"><span class="rm-sistema__hora">9:41</span><span class="rm-sistema__iconos"><svg fill="currentColor" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg><svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewbox="0 0 17 12" width="17"><path d="M1.5 4.3a10 10 0 0 1 14 0"></path><path d="M4.2 7.1a6.2 6.2 0 0 1 8.6 0"></path><path d="M6.9 9.9a2.4 2.4 0 0 1 3.2 0"></path></svg><svg height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity=".4" rx="3.6" stroke="currentColor" width="23" x="0.5" y="0.5"></rect><rect fill="currentColor" height="8.6" rx="2" width="19.6" x="2.2" y="2.2"></rect><path d="M25 4.4v4.2c.8-.3 1.4-1.1 1.4-2.1S25.8 4.7 25 4.4Z" fill="currentColor" opacity=".45"></path></svg></span></div>
+<header class="rm-barra">
+<button aria-label="Cerrar el reproductor" class="rm-boton-icono" data-atras="" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="rm-barra__contexto">
+<span class="rm-barra__antetitulo pie">Reproduciendo desde</span>
+<span class="rm-barra__titulo metadato-fuerte" data-ahora="serie">El Eco del Vacío</span>
+</div>
+<div class="rm-barra__acciones">
+<button aria-label="Más opciones del capítulo" class="rm-boton-icono" data-capa="reproductor-menu" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg></button>
+</div>
+</header>
+<main class="rm-reproductor" data-reproductor="">
+<img alt="Portada de El Eco del Vacío" class="rm-reproductor__portada" data-ahora="portada" src="img/portada-eco-del-vacio.webp"/>
+<div class="rm-reproductor__cabecera">
+<div class="rm-reproductor__textos">
+<h1 class="rm-reproductor__titulo titulo-pantalla" data-ahora="titulo">Lo que dice el silencio</h1>
+<p class="rm-reproductor__meta metadato" data-ahora="contexto">El Eco del Vacío · T1 · Cap. 3</p>
+</div>
+<button aria-label="Guardada en tu Biblioteca" aria-pressed="true" class="rm-boton-icono" data-accion="guardar" data-ahora="guardar" data-serie="eco" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"></path><path d="m9 10 2 2 4-4"></path></svg></button>
+</div>
+<div aria-label="Posición en el capítulo" aria-valuemax="712" aria-valuemin="0" aria-valuenow="413" aria-valuetext="6 min 53 s de 11 min 52 s" class="rm-deslizador" data-accion="posicion" role="slider" tabindex="0">
+<span class="rm-deslizador__pista"><span class="rm-deslizador__valor" style="width:58%"></span><span class="rm-deslizador__pulgar" style="left:58%"></span></span>
+</div>
+<p class="rm-tiempos"><span class="rm-tiempos__actual tiempo">6:53</span><span class="tiempo"><span class="rm-oculto">Quedan </span>−4:59</span></p>
+<div class="rm-transporte">
+<button aria-label="Retroceder 15 segundos" class="rm-salto" data-accion="salto" data-delta="-15" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg><span aria-hidden="true" class="tiempo">15 s</span></button>
+<button aria-label="Capítulo anterior: La estación Kepler" class="rm-boton-icono rm-boton-icono--grande" data-accion="anterior" data-ahora="anterior" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" x2="5" y1="19" y2="5"></line></svg></button>
+<button aria-label="Reanudar «Lo que dice el silencio»" class="rm-reproducir rm-reproducir--grande" data-accion="reproducir" data-ahora="pista" data-estado="pausa" data-pista="eco-3" type="button"><span data-icono="reproducir"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></span><span data-icono="pausar" hidden=""><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><rect height="16" rx="1" width="4" x="14" y="4"></rect><rect height="16" rx="1" width="4" x="6" y="4"></rect></svg></span></button>
+<button aria-label="Siguiente capítulo: Interferencia" class="rm-boton-icono rm-boton-icono--grande" data-accion="siguiente" data-ahora="siguiente" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" x2="19" y1="5" y2="19"></line></svg></button>
+<button aria-label="Avanzar 30 segundos" class="rm-salto" data-accion="salto" data-delta="30" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg><span aria-hidden="true" class="tiempo">30 s</span></button>
+</div>
+<div aria-label="Opciones de escucha" class="rm-acciones" role="group">
+<button aria-label="Velocidad: 1×" class="rm-accion" data-accion="velocidad" type="button"><span class="rm-accion__icono titulo-serie">1×</span><span class="rm-accion__etiqueta pie">Velocidad</span></button>
+<button aria-label="Temporizador: apagado" class="rm-accion" data-accion="temporizador" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></span><span class="rm-accion__etiqueta pie">Apagado</span></button>
+<button class="rm-accion" data-capa="reproductor-calificar" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span><span class="rm-accion__etiqueta pie">Comentar</span></button>
+<button class="rm-accion" data-aviso="Enlace del episodio copiado" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg></span><span class="rm-accion__etiqueta pie">Compartir</span></button>
+</div>
+<div aria-label="Más de este capítulo" class="rm-pestanas" role="tablist">
+<button aria-controls="repro-siguiente" aria-selected="true" class="rm-pestana metadato-fuerte" data-reemplazar="reproductor" id="repro-tab-siguiente" role="tab" type="button">A continuación</button>
+<button aria-selected="false" class="rm-pestana metadato" data-ahora="resenas" data-reemplazar="reproductor-resenas" id="repro-tab-resenas" role="tab" tabindex="-1" type="button">Reseñas · 312</button>
+</div>
+<div aria-labelledby="repro-tab-siguiente" class="rm-reproductor__siguiente" data-ahora="lista" id="repro-siguiente" role="tabpanel">
+<div class="rm-item">
+<img alt="" class="rm-item__portada" src="img/portada-eco-del-vacio.webp"/>
+<span class="rm-item__texto">
+<a class="rm-item__enlace rm-item__titulo cuerpo-fuerte" data-accion="pista" data-pista="eco-4" href="#">Interferencia</a>
+<span class="rm-item__linea"><span class="rm-marcador pie-fuerte">T1 · Cap. 4</span><span class="tiempo">11 min</span></span>
+</span>
+<button aria-label="Reproducir «Interferencia»" class="rm-boton-icono" data-accion="pista" data-pista="eco-4" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></button>
+</div>
+</div>
+</main>
+<div aria-hidden="true" class="rm-indicador-inicio"></div>
+</div></template>
+
+<template id="pr-v-reproductor-resenas"><div class="rm-raiz rm-oyente rm-pantalla rm-pantalla--reproductor">
+<div aria-hidden="true" class="rm-sistema"><span class="rm-sistema__hora">9:41</span><span class="rm-sistema__iconos"><svg fill="currentColor" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg><svg fill="none" height="12" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" viewbox="0 0 17 12" width="17"><path d="M1.5 4.3a10 10 0 0 1 14 0"></path><path d="M4.2 7.1a6.2 6.2 0 0 1 8.6 0"></path><path d="M6.9 9.9a2.4 2.4 0 0 1 3.2 0"></path></svg><svg height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity=".4" rx="3.6" stroke="currentColor" width="23" x="0.5" y="0.5"></rect><rect fill="currentColor" height="8.6" rx="2" width="19.6" x="2.2" y="2.2"></rect><path d="M25 4.4v4.2c.8-.3 1.4-1.1 1.4-2.1S25.8 4.7 25 4.4Z" fill="currentColor" opacity=".45"></path></svg></span></div>
+<header class="rm-barra">
+<button aria-label="Cerrar el reproductor" class="rm-boton-icono" data-atras="" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="rm-barra__contexto">
+<span class="rm-barra__antetitulo pie">Reproduciendo desde</span>
+<span class="rm-barra__titulo metadato-fuerte" data-ahora="serie">El Eco del Vacío</span>
+</div>
+<div class="rm-barra__acciones">
+<button aria-label="Más opciones del capítulo" class="rm-boton-icono" data-capa="reproductor-menu" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg></button>
+</div>
+</header>
+<main class="rm-reproductor" data-reproductor="">
+<img alt="Portada de El Eco del Vacío" class="rm-reproductor__portada" data-ahora="portada" src="img/portada-eco-del-vacio.webp"/>
+<div class="rm-reproductor__cabecera">
+<div class="rm-reproductor__textos">
+<h1 class="rm-reproductor__titulo titulo-pantalla" data-ahora="titulo">Lo que dice el silencio</h1>
+<p class="rm-reproductor__meta metadato" data-ahora="contexto">El Eco del Vacío · T1 · Cap. 3</p>
+</div>
+<button aria-label="Guardada en tu Biblioteca" aria-pressed="true" class="rm-boton-icono" data-accion="guardar" data-ahora="guardar" data-serie="eco" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"></path><path d="m9 10 2 2 4-4"></path></svg></button>
+</div>
+<div aria-label="Posición en el capítulo" aria-valuemax="712" aria-valuemin="0" aria-valuenow="413" aria-valuetext="6 min 53 s de 11 min 52 s" class="rm-deslizador" data-accion="posicion" role="slider" tabindex="0">
+<span class="rm-deslizador__pista"><span class="rm-deslizador__valor" style="width:58%"></span><span class="rm-deslizador__pulgar" style="left:58%"></span></span>
+</div>
+<p class="rm-tiempos"><span class="rm-tiempos__actual tiempo">6:53</span><span class="tiempo"><span class="rm-oculto">Quedan </span>−4:59</span></p>
+<div class="rm-transporte">
+<button aria-label="Retroceder 15 segundos" class="rm-salto" data-accion="salto" data-delta="-15" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg><span aria-hidden="true" class="tiempo">15 s</span></button>
+<button aria-label="Capítulo anterior: La estación Kepler" class="rm-boton-icono rm-boton-icono--grande" data-accion="anterior" data-ahora="anterior" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" x2="5" y1="19" y2="5"></line></svg></button>
+<button aria-label="Reanudar «Lo que dice el silencio»" class="rm-reproducir rm-reproducir--grande" data-accion="reproducir" data-ahora="pista" data-estado="pausa" data-pista="eco-3" type="button"><span data-icono="reproducir"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></span><span data-icono="pausar" hidden=""><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><rect height="16" rx="1" width="4" x="14" y="4"></rect><rect height="16" rx="1" width="4" x="6" y="4"></rect></svg></span></button>
+<button aria-label="Siguiente capítulo: Interferencia" class="rm-boton-icono rm-boton-icono--grande" data-accion="siguiente" data-ahora="siguiente" type="button"><svg aria-hidden="true" class="rm-icono rm-icono--s" focusable="false" viewbox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" x2="19" y1="5" y2="19"></line></svg></button>
+<button aria-label="Avanzar 30 segundos" class="rm-salto" data-accion="salto" data-delta="30" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg><span aria-hidden="true" class="tiempo">30 s</span></button>
+</div>
+<div aria-label="Opciones de escucha" class="rm-acciones" role="group">
+<button aria-label="Velocidad: 1×" class="rm-accion" data-accion="velocidad" type="button"><span class="rm-accion__icono titulo-serie">1×</span><span class="rm-accion__etiqueta pie">Velocidad</span></button>
+<button aria-label="Temporizador: apagado" class="rm-accion" data-accion="temporizador" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></span><span class="rm-accion__etiqueta pie">Apagado</span></button>
+<button class="rm-accion" data-capa="reproductor-calificar" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span><span class="rm-accion__etiqueta pie">Comentar</span></button>
+<button class="rm-accion" data-aviso="Enlace del episodio copiado" type="button"><span class="rm-accion__icono"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg></span><span class="rm-accion__etiqueta pie">Compartir</span></button>
+</div>
+<div aria-label="Más de este capítulo" class="rm-pestanas" role="tablist">
+<button aria-selected="false" class="rm-pestana metadato" data-reemplazar="reproductor" id="repro-tab-siguiente" role="tab" tabindex="-1" type="button">A continuación</button>
+<button aria-controls="repro-resenas" aria-selected="true" class="rm-pestana metadato-fuerte" data-ahora="resenas" data-reemplazar="reproductor-resenas" id="repro-tab-resenas" role="tab" type="button">Reseñas · 312</button>
+</div>
+<div aria-labelledby="repro-tab-resenas" class="rm-reproductor__siguiente rm-lista" data-ahora="resenas-lista" id="repro-resenas" role="tabpanel">
+<div class="rm-resumen-resenas"><span class="rm-resumen-resenas__nota"><span class="titulo-pantalla rm-numero">4,9</span><span class="pie">312 reseñas</span></span>
+<span class="rm-resumen-resenas__texto"><span aria-label="4,9 de 5 estrellas" class="rm-estrellas" role="img"><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></span><button class="rm-boton rm-boton--secundario rm-boton--pequeno boton" data-capa="reproductor-calificar" type="button"><svg aria-hidden="true" class="rm-icono" focusable="false" viewbox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"></path></svg>Escribir reseña</button></span></div>
+<article class="rm-resena"><div class="rm-resena__cabecera"><span aria-hidden="true" class="rm-avatar rm-avatar--m rm-avatar--img"><img alt="" src="img/retrato-11.webp"/></span><span class="rm-resena__quien"><span class="cuerpo-fuerte">Camila Torres</span><span class="pie">Hace 2 días</span></span><span aria-label="5 de 5 estrellas" class="rm-estrellas" role="img"><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></span></div><p class="rm-resena__texto cuerpo">El diseño de sonido es increíble. Lo escuché de noche y no pude parar.</p></article><article class="rm-resena"><div class="rm-resena__cabecera"><span aria-hidden="true" class="rm-avatar rm-avatar--m rm-avatar--img"><img alt="" src="img/retrato-12.webp"/></span><span class="rm-resena__quien"><span class="cuerpo-fuerte">Julián Pérez</span><span class="pie">Hace 5 días</span></span><span aria-label="4 de 5 estrellas" class="rm-estrellas" role="img"><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella rm-estrella--vacia" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></span></div><p class="rm-resena__texto cuerpo">La historia engancha desde el primer minuto. Ya quiero el siguiente capítulo.</p></article><article class="rm-resena"><div class="rm-resena__cabecera"><span aria-hidden="true" class="rm-avatar rm-avatar--m rm-avatar--img"><img alt="" src="img/retrato-15.webp"/></span><span class="rm-resena__quien"><span class="cuerpo-fuerte">Sara Gómez</span><span class="pie">Hace 1 semana</span></span><span aria-label="5 de 5 estrellas" class="rm-estrellas" role="img"><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="rm-icono rm-icono--estrella" focusable="false" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></span></div><p class="rm-resena__texto cuerpo">Con audífonos se siente como estar dentro de la estación.</p></article>
+</div>
+</main>
+<div aria-hidden="true" class="rm-indicador-inicio"></div>
+</div></template>
+</body>
